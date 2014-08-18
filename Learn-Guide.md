@@ -60,7 +60,7 @@ Win ... 大概 Rails 101 的程度就極限了吧 ... XD
 
 
 
-**然後，就能成功踏入 [Beginning Rails](http://learn-rails.today/guides/beginning) 的領域，第一步！**
+**然後，就能成功踏入 [Beginning Rails](http://learn-rails.today/guides/beginning) 領域的第一步！**
 
 ## 略懂級 
 
