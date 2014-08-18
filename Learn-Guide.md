@@ -2,7 +2,7 @@
 
 ## 超新手級(完全沒接觸過、開發環境尚未安裝)
 
-### [RailsBride 繁體中文版](http://zh-tw.railsbridge.org/docs/)
+### [RailsBridge 繁體中文版](http://zh-tw.railsbridge.org/docs/)
 
 教材適用 win / linux / OSX 等作業系統
 
