@@ -1,3 +1,5 @@
+# 『免費』＋『中文』的 Ruby on Rails 學習指南
+
 ## 超新手級(完全沒接觸過、開發環境尚未安裝)
 
 ### [RailsBride 繁體中文版](http://zh-tw.railsbridge.org/docs/)
