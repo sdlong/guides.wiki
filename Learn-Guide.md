@@ -32,6 +32,7 @@
 
 [直接用終端機呼叫 sublime text 2 開特定檔案的方法](http://sdlong.logdown.com/posts/175877)
 
+[終端機 Terminal 設定](https://github.com/rocodev/guides/wiki/setup-termnial-environment)
 
 [SourceTree 好用的免費 git 版本控制管理軟體](http://sdlong.logdown.com/posts/174883)
 
