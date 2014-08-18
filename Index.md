@@ -1,0 +1,1 @@
+[免費＋中文的 Ruby on Rails 學習指南](https://github.com/sdlong/guides/wiki/%E3%80%8E%E5%85%8D%E8%B2%BB%E3%80%8F%EF%BC%8B%E3%80%8E%E4%B8%AD%E6%96%87%E3%80%8F%E7%9A%84-Ruby-on-Rails-%E5%AD%B8%E7%BF%92%E6%8C%87%E5%8D%97)
