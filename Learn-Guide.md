@@ -48,7 +48,19 @@ Win ... 大概 Rails 101 的程度就極限了吧 ... XD
 
 [Rails 101s ( Newbie Friendly 改編)](http://rails101s.logdown.com/)
 
-**這時候的你，應該就能踏入到 [Beginning Rails](http://learn-rails.today/guides/beginning) 的世界**
+這時候的你，可以開始尋找 [教材資源(左半部的連結)](http://learn-rails.today/guides/beginning) 補強自己不足的部分，例如：
+
+- Git
+
+- Command Line 
+
+- HTML / CSS 基本概念
+
+- Javascript & jQuery
+
+
+
+**然後，就能成功踏入 [Beginning Rails](http://learn-rails.today/guides/beginning) 的領域，第一步！**
 
 ## 略懂級 
 
@@ -79,6 +91,7 @@ Win ... 大概 Rails 101 的程度就極限了吧 ... XD
 
 
 ## Intermediate Rails 最低就職標準級
+
 
 原始碼: [66kjobs](https://github.com/xdite/66kjobs), [成品](http://66kjobs.tw/)
 (我媽問我怎麼在跪著看 code )
