@@ -4,7 +4,7 @@
 
 ### [RailsBridge 繁體中文版](http://zh-tw.railsbridge.org/docs/)
 
-教材適用 win / linux / OSX 等作業系統
+教材適用 Windows / Linux / Mac OS X 等作業系統
 
 上手簡單，幾乎沒什麼地雷，可以讓身為新手的您快速體驗 Ruby on Rails 的魔力
 
