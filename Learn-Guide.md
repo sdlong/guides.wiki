@@ -27,7 +27,7 @@
 
 > "PlainTasks" 好用的 TODO [管理小工具](https://github.com/aziz/PlainTasks)
 
-> "ERB Snippets" 超讚的 [ERB helper](https://github.com/matthewrobertson/ERB-Sublime-Snippets), 未來在編輯大量的 html.erb 檔案你會愛上他的
+> "ERB Snippets" 超讚的 [ERB helper](https://github.com/sdlong/ERB-Sublime-Snippets), 未來在編輯大量的 html.erb 檔案你會愛上他的(sdlong edition: 適合用於 simple_form 的小小改版)
 
 
 [直接用終端機呼叫 sublime text 2 開特定檔案的方法](http://sdlong.logdown.com/posts/175877)
