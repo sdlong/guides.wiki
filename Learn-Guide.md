@@ -106,4 +106,5 @@ Windows ... 大概 Rails 101 的程度就極限了吧 ... XD
 開始探索 Ruby 語法
 
 [20分鐘體驗 Ruby ](https://www.ruby-lang.org/zh_tw/documentation/quickstart/)
+
 [笨幫法學 Ruby ](http://lrthw.github.io/)
