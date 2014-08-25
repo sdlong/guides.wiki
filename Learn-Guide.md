@@ -100,3 +100,10 @@ Windows ... 大概 Rails 101 的程度就極限了吧 ... XD
 原始碼: [RailsConf CFP](https://github.com/rubycentral/cfp-app), [成品](http://railsconf.com/cfp)
 
 (歡迎各位提供不錯的 Open Source Project )
+
+---
+
+開始探索 Ruby 語法
+
+[20分鐘體驗 Ruby ](https://www.ruby-lang.org/zh_tw/documentation/quickstart/)
+[笨幫法學 Ruby ](http://lrthw.github.io/)
