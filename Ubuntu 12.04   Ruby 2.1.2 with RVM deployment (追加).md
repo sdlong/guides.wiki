@@ -8,7 +8,8 @@ fork form [here](https://github.com/bob76828/Notes/wiki/Setup-Ruby-on-Rails-Prod
 * `sudo apt-get install mysql-server`
 * `sudo apt-get install libmysqlclient-dev`
 
-最後的 secrets.yml 會有 bug
+最後的 secrets.yml 會有 bug 
+處理方式 ... <font color='red'>TODO </font>
 
 ===
 
