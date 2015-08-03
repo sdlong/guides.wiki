@@ -25,8 +25,6 @@
 
 > 然後輸入 `Cmd` + `Shift` + `p` => `Install ...` 選擇 之後會出現搜尋框，即可輸入關鍵字來安裝套件
 
-> "PlainTasks" 好用的 TODO [管理小工具](https://github.com/aziz/PlainTasks)
-
 > "ERB Snippets" 超讚的 [ERB helper](https://github.com/sdlong/ERB-Sublime-Snippets), 未來在編輯大量的 html.erb 檔案你會愛上他的(sdlong edition: 適合用於 simple_form 的小小改版)
 
 
