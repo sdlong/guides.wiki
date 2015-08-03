@@ -43,10 +43,7 @@ Windows ... 大概 Rails 101 的程度就極限了吧 ... XD
 
 ### 實戰教材: Rails 101
 
-[Rails 101 (原版)](https://leanpub.com/rails-101)
-
-[Rails 101s (Newbie Friendly 改編)](http://rails101s.logdown.com/)
-
+[Rails 101](http://growth.xdite.net/courses/rails-101)
 
 
 ## 略懂級 
