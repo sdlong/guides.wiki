@@ -53,6 +53,7 @@ ZSH_THEME="agnoster"
 
 修改 ~/.zshrc 換成以下內容
 https://gist.github.com/sdlong/527ce5c44359e4539822cbed37a35861
+(第一行的 `DEFAULT_USER="sdlong"` 可以改成你要的名稱)
 
 修改 ~/.oh-my-zsh/themes/agnoster.zsh-theme 換成以下內容
 https://gist.github.com/sdlong/36cde59ac83367f85830b340698169a3
